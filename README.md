@@ -1,73 +1,161 @@
-# React + TypeScript + Vite
+# FurnitureLux — Luxury Furniture Web Experience
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FurnitureLux is a premium furniture website designed to showcase luxury furniture collections with an elegant, modern, and immersive user experience. This project emphasizes visual storytelling, smooth animations, and high-end UI aesthetics.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project Overview
 
-## React Compiler
+FurnitureLux is a modern luxury furniture web prototype built for portfolio and brand showcase purposes. The website focuses on clean layouts, large imagery, subtle parallax effects, and refined animations to deliver a premium browsing experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- Full-width hero section with transparent navigation
+- About section with animated content blocks
+- Furniture categories with hover and scroll effects
+- Room showcase with floating product cards
+- Product grid layout (no horizontal scroll)
+- Parallax hover animations on product cards
+- Featured collections with animated overlays
+- Testimonials section with depth-based opacity design
+- Footer with social media icons and contact info
+- Smooth scroll reveal animations using Framer Motion
+- Fully responsive (desktop, tablet, mobile)
+- SEO-friendly structure
+- Reusable UI components
+- Minimal brown & neutral luxury color palette
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stack
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- React 18
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- React Router DOM
+- Lucide React (Icons)
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Folder Structure
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+furniturelux/
+├─ public/
+│  └─ projects/
+│     └─ furniturelux/
+│        ├─ thumbnail.jpg
+│        ├─ hero.jpg
+│        ├─ categories.jpg
+│        ├─ rooms.jpg
+│        ├─ products.jpg
+│        └─ testimonials.jpg
+│
+├─ src/
+│  ├─ components/
+│  │  ├─ layout/
+│  │  │  ├─ Container.tsx
+│  │  │  ├─ Section.tsx
+│  │  │  ├─ Navbar.tsx
+│  │  │  └─ Footer.tsx
+│  │  │
+│  │  ├─ sections/
+│  │  │  ├─ Hero.tsx
+│  │  │  ├─ About.tsx
+│  │  │  ├─ Categories.tsx
+│  │  │  ├─ Rooms.tsx
+│  │  │  ├─ Products.tsx
+│  │  │  ├─ Collections.tsx
+│  │  │  └─ Testimonials.tsx
+│  │  │
+│  │  └─ ui/
+│  │     ├─ CategoryCard.tsx
+│  │     ├─ RoomCard.tsx
+│  │     ├─ ProductCard.tsx
+│  │     ├─ CollectionCard.tsx
+│  │     ├─ TestimonialCard.tsx
+│  │     └─ SectionTitle.tsx
+│  │
+│  ├─ data/
+│  │  ├─ categories.ts
+│  │  ├─ rooms.ts
+│  │  ├─ products.ts
+│  │  ├─ collections.ts
+│  │  ├─ testimonials.ts
+│  │  └─ footer.ts
+│  │
+│  ├─ pages/
+│  │  ├─ Home.tsx
+│  │  └─ index.tsx
+│  │
+│  ├─ styles/
+│  │  └─ globals.css
+│  │
+│  └─ main.tsx
+│
+├─ package.json
+├─ tailwind.config.js
+├─ tsconfig.json
+└─ README.md
+
+---
+
+## Installation
+
+1. Clone repository
+
+git clone https://github.com/rezazidan/furniturelux.git
+cd furniturelux
+
+2. Install dependencies
+
+npm install
+
+3. Run development server
+
+npm run dev
+
+Application will run at:
+
+http://localhost:3000
+
+---
+
+## Styling & Animation
+
+- Tailwind CSS utility-first styling
+- Custom brown luxury color palette
+- Large imagery for premium impact
+- Framer Motion for scroll, hover, and parallax animations
+- Subtle motion only (no aggressive animation)
+
+---
+
+## Responsive Design
+
+- Desktop-first layout
+- Tablet optimized grid
+- Mobile single-column layout
+- Touch-friendly interactions
+
+---
+
+## Future Improvements
+
+- Backend / CMS integration
+- Admin dashboard
+- Product filtering & search
+- Dark / Light mode
+- Performance optimization
+- API integration
+
+---
+
+## License
+
+This project is for portfolio and educational use only. Commercial use requires permission.
+
+
+FurnitureLux is designed to represent a modern luxury brand with clarity, elegance, and smooth interaction.
