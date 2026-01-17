@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global reset & luxury feel */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-brown-dark font-body;
+}
+
+section {
+  position: relative;
+}
+
+/* Hide scrollbar for all elements yang pakai class .scrollbar-none */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none; /* IE dan Edge */
+  scrollbar-width: none; /* Firefox */
+}
